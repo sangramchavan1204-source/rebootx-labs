@@ -1,0 +1,12 @@
+{
+  "title": "Find errors in an application log",
+  "description": "RebootX Application Support lab",
+  "details": {
+    "intro": { "text": "intro.md", "background": "setup.sh" },
+    "steps": [
+      { "title": "Count the errors", "text": "step1.md", "verify": "verify1.sh" }
+    ],
+    "finish": { "text": "finish.md" }
+  },
+  "backend": { "imageid": "ubuntu" }
+}
