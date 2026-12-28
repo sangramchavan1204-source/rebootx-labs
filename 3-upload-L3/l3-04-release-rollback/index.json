@@ -1,0 +1,24 @@
+{
+  "title": "L3-04: Roll back a failed release",
+  "description": "Restore service by returning to the previous version",
+  "details": {
+    "intro": {
+      "text": "intro.md",
+      "background": "setup.sh",
+      "foreground": "wait.sh"
+    },
+    "steps": [
+      {
+        "title": "Roll back a failed release",
+        "text": "task.md",
+        "verify": "verify.sh"
+      }
+    ],
+    "finish": {
+      "text": "finish.md"
+    }
+  },
+  "backend": {
+    "imageid": "ubuntu"
+  }
+}

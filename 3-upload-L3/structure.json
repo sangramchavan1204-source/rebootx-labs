@@ -1,0 +1,100 @@
+{
+  "items": [
+    {
+      "path": "l1-01-morning-health-check"
+    },
+    {
+      "path": "l1-02-find-large-files"
+    },
+    {
+      "path": "l1-03-log-time-window"
+    },
+    {
+      "path": "l1-04-permission-denied"
+    },
+    {
+      "path": "l1-05-process-and-port"
+    },
+    {
+      "path": "l1-06-service-down"
+    },
+    {
+      "path": "l1-07-url-health-check"
+    },
+    {
+      "path": "l1-08-missing-feed-files"
+    },
+    {
+      "path": "l1-09-archive-old-logs"
+    },
+    {
+      "path": "l1-10-incident-triage"
+    },
+    {
+      "path": "l2-01-disk-full"
+    },
+    {
+      "path": "l2-02-high-cpu"
+    },
+    {
+      "path": "l2-03-service-wont-start"
+    },
+    {
+      "path": "l2-04-port-conflict"
+    },
+    {
+      "path": "l2-05-slow-endpoint"
+    },
+    {
+      "path": "l2-06-http-5xx-analysis"
+    },
+    {
+      "path": "l2-07-cron-job-failed"
+    },
+    {
+      "path": "l2-08-sql-failed-payments"
+    },
+    {
+      "path": "l2-09-db-connection-failed"
+    },
+    {
+      "path": "l2-10-health-check-script"
+    },
+    {
+      "path": "l2-11-log-rotation"
+    },
+    {
+      "path": "l2-12-ssl-certificate-expiry"
+    },
+    {
+      "path": "l2-13-bad-feed-records"
+    },
+    {
+      "path": "l3-01-deleted-file-holding-disk"
+    },
+    {
+      "path": "l3-02-too-many-open-files"
+    },
+    {
+      "path": "l3-03-root-cause-analysis"
+    },
+    {
+      "path": "l3-04-release-rollback"
+    },
+    {
+      "path": "l3-05-docker-container-exits"
+    },
+    {
+      "path": "l3-06-k8s-crashloopbackoff"
+    },
+    {
+      "path": "l3-07-k8s-service-no-endpoints"
+    },
+    {
+      "path": "l3-08-k8s-failed-rollout"
+    },
+    {
+      "path": "log-errors"
+    }
+  ]
+}

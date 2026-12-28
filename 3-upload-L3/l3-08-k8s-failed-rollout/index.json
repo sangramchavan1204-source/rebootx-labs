@@ -1,0 +1,24 @@
+{
+  "title": "L3-08: Failed rollout and ImagePullBackOff",
+  "description": "Undo a Kubernetes deployment with a bad image",
+  "details": {
+    "intro": {
+      "text": "intro.md",
+      "background": "setup.sh",
+      "foreground": "wait.sh"
+    },
+    "steps": [
+      {
+        "title": "Failed rollout and ImagePullBackOff",
+        "text": "task.md",
+        "verify": "verify.sh"
+      }
+    ],
+    "finish": {
+      "text": "finish.md"
+    }
+  },
+  "backend": {
+    "imageid": "kubernetes-kubeadm-1node"
+  }
+}

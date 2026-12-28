@@ -1,0 +1,24 @@
+{
+  "title": "L3-06: Pod in CrashLoopBackOff",
+  "description": "Fix a deployment that reads the wrong ConfigMap",
+  "details": {
+    "intro": {
+      "text": "intro.md",
+      "background": "setup.sh",
+      "foreground": "wait.sh"
+    },
+    "steps": [
+      {
+        "title": "Pod in CrashLoopBackOff",
+        "text": "task.md",
+        "verify": "verify.sh"
+      }
+    ],
+    "finish": {
+      "text": "finish.md"
+    }
+  },
+  "backend": {
+    "imageid": "kubernetes-kubeadm-1node"
+  }
+}
